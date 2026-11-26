@@ -1,0 +1,10 @@
+{
+  "calls": 2000,
+  "peak_hour": 11,
+  "peak_calls": 261,
+  "avg_handle_min": 5.9,
+  "avg_hold_sec": 124.2,
+  "csat_mean": 3.5,
+  "fcr_rate": 0.5835,
+  "agents_needed_peak": 26
+}
